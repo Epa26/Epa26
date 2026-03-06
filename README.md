@@ -1,4 +1,4 @@
-Software Engineer | Full-Stack Dev | Web applications programmer - TypeScript - React -NestJS - MongoDB - AI
+Ingeniero Civil Informatico | Full-Stack Dev | Web applications programmer - TypeScript - React -NestJS - MongoDB - AI
 
 # Technologies ⚙️
 
